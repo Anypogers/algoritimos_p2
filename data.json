@@ -1,0 +1,10 @@
+{
+  "pedidos": [],
+  "estoque": [],
+  "filamentos": [
+    {
+      "nome": "Filamento Vermelho",
+      "quantidade": 201
+    }
+  ]
+}
